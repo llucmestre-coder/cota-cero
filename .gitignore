@@ -17,3 +17,7 @@ prototips/
 Thumbs.db
 .DS_Store
 desktop.ini
+.dev.vars
+.dev.vars.*
+.env
+.env.*
