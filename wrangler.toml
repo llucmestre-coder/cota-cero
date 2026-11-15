@@ -14,3 +14,16 @@ id = "994bf9fd07044d80969c39e4d4ee2237"
 binding = "LEADS"
 database_name = "cota-cero-leads"
 database_id = "f7ea7cca-034c-4efc-8cff-7fdbdcc1e09f"
+
+# Panell amb foto (prototip, functions/api/foto.js). Cap d'aquestes variables és secreta.
+# Secrets que hi calen: TURNSTILE_SECRET sempre; ANTHROPIC_API_KEY (mitjà i alt) i GEMINI_API_KEY (alt).
+[ai]
+binding = "AI"
+
+[vars]
+NIVELL_FOTO = "basic"      # basic | mitja | alt (taula NIVELLS de js/foto-nucli.js)
+DIES_FOTO = "0"            # dies que es desen la foto i el render; 0 = no es desa res
+RENDERS_PERSONA = "3"      # per persona i dia
+RENDERS_DIA = "50"         # tots junts, per dia
+LECTURES_PERSONA = "6"
+LECTURES_DIA = "100"

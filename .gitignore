@@ -13,6 +13,7 @@ prompt*.md
 prompts/
 .claude/
 .wrangler/
+prototips/
 Thumbs.db
 .DS_Store
 desktop.ini
